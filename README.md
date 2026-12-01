@@ -2,7 +2,7 @@
 
 Research compendium to reproduce analyses of the article:
 
-Cirino D, Mouquet N, Metzger JP (2024) It is not only about green: modeling streetscapes aesthetic in a megacity. In prep.
+Cirino D, Mouquet N, Metzger JP - CODE TO: "Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people"
 
 ---
 

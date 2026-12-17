@@ -2,6 +2,7 @@
 
 Research compendium to reproduce analyses of the article:
 
+
 Cirino, D.W., Mouquet, N. & Metzger, J.P. Bridging perception and landscape structure: mapping urban streetscape aesthetics as nature’s contributions to people. Sci Rep (2026). https://doi.org/10.1038/s41598-026-83843-2
 
 ---
